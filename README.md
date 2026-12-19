@@ -27,7 +27,7 @@ Java · JavaScript · Python · C# · C
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matheusslena&theme=tokyo-night&hide_border=true" />
+<img src="https://raw.githubusercontent.com/matheusslena/matheusslena/output/snake-dark.svg" alt="Atividade" />
 
 </div>
 
