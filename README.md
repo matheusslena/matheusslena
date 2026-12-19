@@ -13,7 +13,7 @@ Técnico em Desenvolvimento de Sistemas (SENAI) e estudante de Ciência da Compu
 
 ## Sobre mim
 
-- Trabalho na Cooperlink e criei o sistema interno que a equipe usa para agendamentos e estoque de rastreadores.
+- Trabalho na Cooperlink e criei o sistema interno que a equipe usa para agendamentos.
 - Gosto de transformar tarefa repetitiva do dia a dia em ferramenta: back-end em Node.js e Python, banco relacional e um front simples que resolve.
 - Estou em busca de uma vaga efetiva de desenvolvedor júnior (back-end ou full stack) em Campinas e região.
 
